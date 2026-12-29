@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useEffect, useRef } from "react"
+import { useState, useEffect, useRef, useCallback } from "react"
 import { AnimatePresence } from "framer-motion"
 import { Navigation } from "@/components/navigation"
 import { Hero } from "@/components/sections/hero"
@@ -13,6 +13,7 @@ import { SurfingGame } from "@/components/surfing-game"
 export default function Home() {
   const [page, setPage] = useState("home")
   const [showGame, setShowGame] = useState(false)
+  const closeGame = useCallback(() => setShowGame(false), [])
   const spaceCountRef = useRef(0)
   const timeoutRef = useRef<NodeJS.Timeout | null>(null)
 
@@ -25,7 +26,7 @@ export default function Home() {
         return
       }
 
-      if (e.code === "Space") {
+      if (e.code === "Space" && !e.repeat) {
         spaceCountRef.current += 1
 
         // Reset the timeout
@@ -75,11 +76,11 @@ export default function Home() {
 
       {page === "contact" && <Contact />}
 
-      <Footer setPage={setPage} />
+      <Footer setPage={setPage} onSecret={() => setShowGame(true)} />
 
       {/* Easter Egg Game */}
       <AnimatePresence>
-        {showGame && <SurfingGame onClose={() => setShowGame(false)} />}
+        {showGame && <SurfingGame onClose={closeGame} />}
       </AnimatePresence>
     </div>
   )

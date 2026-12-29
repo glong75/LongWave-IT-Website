@@ -1,10 +1,23 @@
+import { useRef } from "react"
 import Image from "next/image"
 
 interface FooterProps {
   setPage: (page: string) => void
+  onSecret: () => void
 }
 
-export function Footer({ setPage }: FooterProps) {
+export function Footer({ setPage, onSecret }: FooterProps) {
+  // Easter egg for phones: tap the tagline three times to open the game
+  const taps = useRef<number[]>([])
+  const handleTap = () => {
+    const now = Date.now()
+    taps.current = [...taps.current.filter((t) => now - t < 1500), now]
+    if (taps.current.length >= 3) {
+      taps.current = []
+      onSecret()
+    }
+  }
+
   const currentYear = new Date().getFullYear()
 
   const links = {
@@ -48,7 +61,7 @@ export function Footer({ setPage }: FooterProps) {
               Riding the Future of IT. We provide reliable managed IT services and
               cybersecurity for small businesses in the Wilmington, NC area.
             </p>
-            <p className="text-sm text-muted-foreground italic">
+            <p onClick={handleTap} className="text-sm text-muted-foreground italic select-none touch-manipulation">
               Riding the Future of IT
             </p>
           </div>
