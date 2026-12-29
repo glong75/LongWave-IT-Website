@@ -79,8 +79,8 @@ export function Hero({ setPage }: HeroProps) {
             variants={fadeUp}
             className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-balance mb-6"
           >
-            <span className="text-foreground">You run your business. </span>
-            <span className="text-primary">We&apos;ll handle the IT.</span>
+            <span className="text-foreground">Dependable IT for </span>
+            <span className="text-primary">Growing Businesses</span>
           </motion.h1>
 
           {/* Description */}
@@ -88,15 +88,15 @@ export function Hero({ setPage }: HeroProps) {
             variants={fadeUp}
             className="max-w-xl text-muted-foreground text-lg leading-relaxed text-pretty mb-10"
           >
-            Slow computers, security worries, and tech problems nobody has time for?
-            LongWave takes them off your plate, with friendly local support for small
-            businesses in the Wilmington, NC area.
+            LongWave Technologies provides managed IT, cybersecurity, and data backup for
+            small and mid-sized businesses in the Wilmington, NC area, so your team can
+            work securely and productively.
           </motion.p>
 
           {/* CTA Buttons */}
           <motion.div variants={fadeUp} className="flex flex-wrap gap-4 justify-center mb-16">
             <Button size="lg" onClick={() => setPage("contact")}>
-              Get a Free Consultation
+              Schedule a Consultation
             </Button>
             <a
               href="tel:+19102508347"

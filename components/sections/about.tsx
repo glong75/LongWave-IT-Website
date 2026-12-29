@@ -23,27 +23,27 @@ export function About() {
   const values = [
     {
       icon: Activity,
-      title: "Fewer Interruptions",
+      title: "Proactive Management",
       description:
-        "We keep an eye on your systems and keep them updated, so many problems get fixed before they slow you down.",
+        "Continuous monitoring and regular updates help us identify and address issues before they disrupt your operations.",
     },
     {
       icon: ShieldCheck,
-      title: "Better Protection",
+      title: "Security First",
       description:
-        "Security tools and backups help guard your business and customer data against hackers, mistakes, and failed hardware.",
+        "Layered security and reliable backups help protect your business and client data from cyber threats, human error, and hardware failure.",
     },
     {
       icon: Headphones,
-      title: "One Person to Call",
+      title: "Dedicated Support",
       description:
-        "You work directly with the person who set up your systems, so you never have to explain your business to a new technician.",
+        "You work directly with an experienced IT professional who knows your systems, your staff, and your business.",
     },
     {
       icon: Tag,
-      title: "No Surprise Pricing",
+      title: "Transparent Pricing",
       description:
-        "Plans are priced per user, per month, so you know what to budget and what you get for it.",
+        "Straightforward per-user monthly plans make your IT costs easy to understand and simple to budget.",
     },
   ]
 
@@ -61,15 +61,14 @@ export function About() {
             variants={fadeUp}
             className="text-3xl sm:text-4xl font-bold mb-4"
           >
-            IT help that <span className="text-primary">feels like part of your team</span>
+            Your Trusted <span className="text-primary">Technology Partner</span>
           </motion.h2>
           <motion.p
             variants={fadeUp}
             className="max-w-3xl mx-auto text-muted-foreground text-lg"
           >
-            You shouldn&apos;t need to be a tech expert to run your business. We look
-            after your computers, security, and backups, explain things in plain
-            English, and tell you what it costs up front.
+            We manage, secure, and support the technology your business depends on, with
+            clear communication, predictable pricing, and a focus on long-term results.
           </motion.p>
         </motion.div>
 
@@ -95,19 +94,19 @@ export function About() {
 
           <motion.div variants={fadeUp} className="lg:col-span-3">
             <h3 className="text-2xl sm:text-3xl font-bold mb-6 text-balance">
-              Meet the <span className="text-primary">person you&apos;ll be calling</span>
+              About the <span className="text-primary">Founder</span>
             </h3>
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed text-pretty">
               <p>
-                I started building computers at 16 and have spent more than a decade
-                working in technology since. I&apos;ve looked after everything from small
-                offices to large enterprise systems, and I&apos;ve built an internal IT
-                department from the ground up.
+                I bring more than a decade of hands-on experience designing, implementing,
+                and managing business technology, from small offices to enterprise-level
+                environments. I have also led the development of an internal IT department
+                from the ground up.
               </p>
               <p>
-                That taught me what businesses really want from IT: things that work,
-                straight answers, and someone who picks up the problem and sees it
-                through. That&apos;s what you get with LongWave.
+                At LongWave, my goal is to give every client reliable systems, strong
+                security, and clear guidance, so they can focus on running their business
+                with confidence in their technology.
               </p>
             </div>
           </motion.div>

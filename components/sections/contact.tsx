@@ -85,14 +85,14 @@ export function Contact() {
             variants={fadeUp}
             className="text-3xl sm:text-4xl font-bold mb-4"
           >
-            Let&apos;s talk about <span className="text-primary">your IT</span>
+            Contact <span className="text-primary">Us</span>
           </motion.h2>
           <motion.p
             variants={fadeUp}
             className="max-w-2xl mx-auto text-muted-foreground text-lg"
           >
-            The first conversation is free. Tell us what&apos;s been frustrating you, and
-            we&apos;ll tell you how we&apos;d fix it.
+            Schedule a complimentary consultation to discuss your technology needs and
+            learn how LongWave can support your business.
           </motion.p>
         </motion.div>
 
@@ -108,7 +108,8 @@ export function Contact() {
               <CardHeader>
                 <CardTitle>Send us a message</CardTitle>
                 <CardDescription>
-                  This opens your email app with the message ready to send. We reply within one business day. Prefer to talk? Call (910) 250-8347.
+                  Submitting this form opens a prepared message in your email application. We
+                  respond within one business day. You may also call us at (910) 250-8347.
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -212,12 +213,12 @@ export function Contact() {
               variants={fadeUp}
               className="p-6 rounded-xl bg-gradient-to-br from-primary/20 to-accent/10 border border-primary/20"
             >
-              <h3 className="text-xl font-semibold mb-3">What happens next</h3>
+              <h3 className="text-xl font-semibold mb-3">Our Process</h3>
               <ul className="space-y-2 text-muted-foreground">
-                <li>1. We have a free call about how your business works</li>
-                <li>2. We look at what you have and what needs attention</li>
-                <li>3. You get a plain-English plan with a clear price</li>
-                <li>4. If it&apos;s a good fit, we take it from there</li>
+                <li>1. Consultation: we discuss your business and its needs</li>
+                <li>2. Assessment: we review your current technology</li>
+                <li>3. Proposal: you receive a clear plan and pricing</li>
+                <li>4. Onboarding: we set up your services and support</li>
               </ul>
             </motion.div>
           </motion.div>
