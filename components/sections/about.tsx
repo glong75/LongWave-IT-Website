@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { motion } from "framer-motion"
-import { Target, Users, Clock, Award } from "lucide-react"
+import { Activity, ShieldCheck, Headphones, Tag } from "lucide-react"
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -22,28 +22,28 @@ const staggerContainer = {
 export function About() {
   const values = [
     {
-      icon: Target,
-      title: "Proactive Approach",
+      icon: Activity,
+      title: "Fewer Interruptions",
       description:
-        "We identify and resolve issues before they impact your business, minimizing downtime and maximizing productivity.",
+        "We keep an eye on your systems and keep them updated, so many problems get fixed before they slow you down.",
     },
     {
-      icon: Users,
-      title: "Partnership Focus",
+      icon: ShieldCheck,
+      title: "Better Protection",
       description:
-        "We build lasting relationships with our clients, becoming an extension of your team rather than just a vendor.",
+        "Security tools and backups help guard your business and customer data against hackers, mistakes, and failed hardware.",
     },
     {
-      icon: Clock,
-      title: "Direct Support",
+      icon: Headphones,
+      title: "One Person to Call",
       description:
         "You work directly with the person who set up your systems, so you never have to explain your business to a new technician.",
     },
     {
-      icon: Award,
-      title: "Industry Expertise",
+      icon: Tag,
+      title: "No Surprise Pricing",
       description:
-        "With years of experience across various industries, we bring proven solutions tailored to your specific needs.",
+        "Plans are priced per user, per month, so you know what to budget and what you get for it.",
     },
   ]
 
@@ -61,15 +61,15 @@ export function About() {
             variants={fadeUp}
             className="text-3xl sm:text-4xl font-bold mb-4"
           >
-            About <span className="text-primary">LongWave</span> Technologies
+            IT help that <span className="text-primary">feels like part of your team</span>
           </motion.h2>
           <motion.p
             variants={fadeUp}
             className="max-w-3xl mx-auto text-muted-foreground text-lg"
           >
-            LongWave Technologies provides dependable managed IT and cybersecurity
-            services focused on long-term partnerships. We prioritize reliability,
-            security, and proactive support to keep your business running smoothly.
+            You shouldn&apos;t need to be a tech expert to run your business. We look
+            after your computers, security, and backups, explain things in plain
+            English, and tell you what it costs up front.
           </motion.p>
         </motion.div>
 
@@ -95,20 +95,21 @@ export function About() {
 
           <motion.div variants={fadeUp} className="lg:col-span-3">
             <h3 className="text-2xl sm:text-3xl font-bold mb-6 text-balance">
-              About the <span className="text-primary">Founder</span>
+              Meet the <span className="text-primary">person you&apos;ll be calling</span>
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed text-pretty">
-              With over a decade of hands-on technology experience, I began my IT
-              journey building computers at age 16 and later served in Information
-              Technology while in the military. Throughout my career, I&apos;ve
-              designed, implemented, and managed business technology environments
-              ranging from small organizations to large enterprise-level operations.
-              I&apos;ve also led the development of an internal IT department from the
-              ground up, giving me firsthand experience with the challenges businesses
-              face every day. My goal is simple: provide reliable, secure, and
-              forward-thinking IT solutions that allow clients to focus on running
-              their business while I handle the technology.
-            </p>
+            <div className="space-y-4 text-muted-foreground text-lg leading-relaxed text-pretty">
+              <p>
+                I started building computers at 16 and have spent more than a decade
+                working in technology since. I&apos;ve looked after everything from small
+                offices to large enterprise systems, and I&apos;ve built an internal IT
+                department from the ground up.
+              </p>
+              <p>
+                That taught me what businesses really want from IT: things that work,
+                straight answers, and someone who picks up the problem and sees it
+                through. That&apos;s what you get with LongWave.
+              </p>
+            </div>
           </motion.div>
         </motion.div>
 
@@ -146,8 +147,8 @@ export function About() {
             <p className="text-muted-foreground">Years of Hands-On IT Experience</p>
           </motion.div>
           <motion.div variants={fadeUp} className="p-6">
-            <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">Military</p>
-            <p className="text-muted-foreground">IT Service Background</p>
+            <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">From $75</p>
+            <p className="text-muted-foreground">Per User, Per Month</p>
           </motion.div>
           <motion.div variants={fadeUp} className="p-6">
             <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">Local</p>

@@ -85,14 +85,14 @@ export function Contact() {
             variants={fadeUp}
             className="text-3xl sm:text-4xl font-bold mb-4"
           >
-            Get in <span className="text-primary">Touch</span>
+            Let&apos;s talk about <span className="text-primary">your IT</span>
           </motion.h2>
           <motion.p
             variants={fadeUp}
             className="max-w-2xl mx-auto text-muted-foreground text-lg"
           >
-            Ready to transform your IT infrastructure? Contact us today for a free
-            consultation and discover how we can help your business thrive.
+            The first conversation is free. Tell us what&apos;s been frustrating you, and
+            we&apos;ll tell you how we&apos;d fix it.
           </motion.p>
         </motion.div>
 
@@ -212,12 +212,12 @@ export function Contact() {
               variants={fadeUp}
               className="p-6 rounded-xl bg-gradient-to-br from-primary/20 to-accent/10 border border-primary/20"
             >
-              <h3 className="text-xl font-semibold mb-3">Why Choose LongWave?</h3>
+              <h3 className="text-xl font-semibold mb-3">What happens next</h3>
               <ul className="space-y-2 text-muted-foreground">
-                <li>Proactive monitoring and maintenance</li>
-                <li>Direct support from the founder</li>
-                <li>Transparent pricing with no hidden fees</li>
-                <li>Customized solutions for your business</li>
+                <li>1. We have a free call about how your business works</li>
+                <li>2. We look at what you have and what needs attention</li>
+                <li>3. You get a plain-English plan with a clear price</li>
+                <li>4. If it&apos;s a good fit, we take it from there</li>
               </ul>
             </motion.div>
           </motion.div>

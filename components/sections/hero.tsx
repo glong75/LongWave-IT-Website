@@ -62,18 +62,25 @@ export function Hero({ setPage }: HeroProps) {
               alt="LongWave Technologies — Riding the Future of IT"
               width={420}
               height={420}
-              className="object-contain w-[300px] h-[300px] sm:w-[380px] sm:h-[380px] lg:w-[420px] lg:h-[420px] [mask-image:radial-gradient(circle_at_center,black_60%,transparent_82%)] [-webkit-mask-image:radial-gradient(circle_at_center,black_60%,transparent_82%)]"
+              className="object-contain w-[200px] h-[200px] sm:w-[240px] sm:h-[240px] lg:w-[260px] lg:h-[260px] [mask-image:radial-gradient(circle_at_center,black_60%,transparent_82%)] [-webkit-mask-image:radial-gradient(circle_at_center,black_60%,transparent_82%)]"
               priority
             />
           </motion.div>
+
+          <motion.p
+            variants={fadeUp}
+            className="mb-4 text-sm font-medium uppercase tracking-widest text-primary"
+          >
+            Riding the Future of IT
+          </motion.p>
 
           {/* Headline */}
           <motion.h1
             variants={fadeUp}
             className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-balance mb-6"
           >
-            <span className="text-foreground">Riding the </span>
-            <span className="text-primary">Future of IT</span>
+            <span className="text-foreground">You run your business. </span>
+            <span className="text-primary">We&apos;ll handle the IT.</span>
           </motion.h1>
 
           {/* Description */}
@@ -81,8 +88,9 @@ export function Hero({ setPage }: HeroProps) {
             variants={fadeUp}
             className="max-w-xl text-muted-foreground text-lg leading-relaxed text-pretty mb-10"
           >
-            Managed IT and cybersecurity for small businesses in Wilmington, NC and the
-            surrounding area. Clear per-user pricing, and direct support from the founder.
+            Slow computers, security worries, and tech problems nobody has time for?
+            LongWave takes them off your plate, with friendly local support for small
+            businesses in the Wilmington, NC area.
           </motion.p>
 
           {/* CTA Buttons */}

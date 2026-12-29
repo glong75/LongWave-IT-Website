@@ -30,7 +30,7 @@ export function Services({ setPage }: ServicesProps) {
     {
       icon: Server,
       name: "Managed IT",
-      description: "End-to-end management of your business technology environment.",
+      description: "Day-to-day care for your computers, plus help when something goes wrong.",
       features: [
         "24/7 System Monitoring",
         "Automated Patching",
@@ -41,7 +41,7 @@ export function Services({ setPage }: ServicesProps) {
     {
       icon: ShieldCheck,
       name: "Cybersecurity",
-      description: "Layered protection that keeps your data and people secure.",
+      description: "Several layers of protection for your data, devices, and people.",
       features: [
         "Microsoft Defender Management",
         "Huntress EDR Protection",
@@ -52,7 +52,7 @@ export function Services({ setPage }: ServicesProps) {
     {
       icon: Cloud,
       name: "Cloud Solutions",
-      description: "Modern, scalable cloud infrastructure tailored to your needs.",
+      description: "Get to your email and files securely from the office, home, or the road.",
       features: [
         "Microsoft 365 Management",
         "Cloud Migration",
@@ -63,7 +63,7 @@ export function Services({ setPage }: ServicesProps) {
     {
       icon: HardDriveDownload,
       name: "Backup & Recovery",
-      description: "Reliable backups and rapid recovery to keep you running.",
+      description: "A safe copy of your data and a plan for getting back to work.",
       features: [
         "Automated Cloud Backup",
         "Disaster Recovery Planning",
@@ -74,7 +74,7 @@ export function Services({ setPage }: ServicesProps) {
     {
       icon: Network,
       name: "Network Management",
-      description: "Fast, secure, and dependable networking for your business.",
+      description: "Wi-Fi and internet your staff and customers can count on.",
       features: [
         "Firewall Configuration",
         "Wi-Fi Design & Deployment",
@@ -85,7 +85,7 @@ export function Services({ setPage }: ServicesProps) {
     {
       icon: Headphones,
       name: "IT Consulting",
-      description: "Strategic guidance to align technology with your goals.",
+      description: "Honest advice on what to buy, what to skip, and what to plan for.",
       features: [
         "Technology Roadmaps",
         "Quarterly Business Reviews",
@@ -154,15 +154,14 @@ export function Services({ setPage }: ServicesProps) {
             variants={fadeUp}
             className="text-3xl sm:text-4xl font-bold mb-4 text-balance"
           >
-            Services & <span className="text-primary">Solutions</span>
+            How we can <span className="text-primary">help</span>
           </motion.h2>
           <motion.p
             variants={fadeUp}
             className="max-w-2xl mx-auto text-muted-foreground text-lg text-pretty"
           >
-            From day-to-day support to long-term strategy, we deliver reliable,
-            secure, and forward-thinking IT solutions backed by our commitment to
-            exceptional service.
+            Everything a small business needs to stay up, running, and protected,
+            without hiring a full-time IT person.
           </motion.p>
         </motion.div>
 
@@ -216,8 +215,8 @@ export function Services({ setPage }: ServicesProps) {
             variants={fadeUp}
             className="max-w-2xl mx-auto text-muted-foreground text-lg leading-relaxed text-pretty"
           >
-            Choose the plan that fits your business needs. Every package includes our
-            commitment to proactive support and exceptional service.
+            Pick the level of support that fits. Not sure which one? We&apos;ll help you
+            choose on a free call.
           </motion.p>
         </motion.div>
 
