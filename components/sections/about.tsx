@@ -35,9 +35,9 @@ export function About() {
     },
     {
       icon: Clock,
-      title: "24/7 Availability",
+      title: "Direct Support",
       description:
-        "Our dedicated support team is available around the clock to ensure your systems run smoothly at all times.",
+        "You work directly with the person who set up your systems, so you never have to explain your business to a new technician.",
     },
     {
       icon: Award,
@@ -73,6 +73,45 @@ export function About() {
           </motion.p>
         </motion.div>
 
+        {/* About the Founder */}
+        <motion.div
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={staggerContainer}
+          className="mb-20 grid lg:grid-cols-5 gap-12 items-center"
+        >
+          <motion.div variants={fadeUp} className="lg:col-span-2">
+            <div className="relative aspect-square max-w-md mx-auto overflow-hidden rounded-2xl border border-border">
+              <Image
+                src="/founder.jpg"
+                alt="Portrait of the founder of LongWave Technologies"
+                fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                className="object-cover"
+              />
+            </div>
+          </motion.div>
+
+          <motion.div variants={fadeUp} className="lg:col-span-3">
+            <h3 className="text-2xl sm:text-3xl font-bold mb-6 text-balance">
+              About the <span className="text-primary">Founder</span>
+            </h3>
+            <p className="text-muted-foreground text-lg leading-relaxed text-pretty">
+              With over a decade of hands-on technology experience, I began my IT
+              journey building computers at age 16 and later served in Information
+              Technology while in the military. Throughout my career, I&apos;ve
+              designed, implemented, and managed business technology environments
+              ranging from small organizations to large enterprise-level operations.
+              I&apos;ve also led the development of an internal IT department from the
+              ground up, giving me firsthand experience with the challenges businesses
+              face every day. My goal is simple: provide reliable, secure, and
+              forward-thinking IT solutions that allow clients to focus on running
+              their business while I handle the technology.
+            </p>
+          </motion.div>
+        </motion.div>
+
         <motion.div
           initial="hidden"
           whileInView="show"
@@ -103,55 +142,16 @@ export function About() {
           className="mt-20 grid md:grid-cols-3 gap-8 text-center"
         >
           <motion.div variants={fadeUp} className="p-6">
-            <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">99.9%</p>
-            <p className="text-muted-foreground">Uptime Guarantee</p>
+            <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">10+</p>
+            <p className="text-muted-foreground">Years of Hands-On IT Experience</p>
           </motion.div>
           <motion.div variants={fadeUp} className="p-6">
-            <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">24/7</p>
-            <p className="text-muted-foreground">Support Available</p>
+            <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">Military</p>
+            <p className="text-muted-foreground">IT Service Background</p>
           </motion.div>
           <motion.div variants={fadeUp} className="p-6">
-            <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">500+</p>
-            <p className="text-muted-foreground">Endpoints Managed</p>
-          </motion.div>
-        </motion.div>
-
-        {/* About the Founder */}
-        <motion.div
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, margin: "-100px" }}
-          variants={staggerContainer}
-          className="mt-24 grid lg:grid-cols-5 gap-12 items-center"
-        >
-          <motion.div variants={fadeUp} className="lg:col-span-2">
-            <div className="relative aspect-square max-w-md mx-auto overflow-hidden rounded-2xl border border-border">
-              <Image
-                src="/founder.jpg"
-                alt="Portrait of the founder of LongWave Technologies"
-                fill
-                sizes="(max-width: 1024px) 100vw, 40vw"
-                className="object-cover"
-              />
-            </div>
-          </motion.div>
-
-          <motion.div variants={fadeUp} className="lg:col-span-3">
-            <h3 className="text-2xl sm:text-3xl font-bold mb-6 text-balance">
-              About the <span className="text-primary">Founder</span>
-            </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed text-pretty">
-              With over a decade of hands-on technology experience, I began my IT
-              journey building computers at age 16 and later served in Information
-              Technology while in the military. Throughout my career, I&apos;ve
-              designed, implemented, and managed business technology environments
-              ranging from small organizations to large enterprise-level operations.
-              I&apos;ve also led the development of an internal IT department from the
-              ground up, giving me firsthand experience with the challenges businesses
-              face every day. My goal is simple: provide reliable, secure, and
-              forward-thinking IT solutions that allow clients to focus on running
-              their business while I handle the technology.
-            </p>
+            <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">Local</p>
+            <p className="text-muted-foreground">To the Wilmington, NC Area</p>
           </motion.div>
         </motion.div>
       </div>

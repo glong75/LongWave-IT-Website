@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { motion } from "framer-motion"
-import { Shield, Monitor, Cloud, Headphones } from "lucide-react"
+import { Shield, Monitor, Cloud, Headphones, Phone } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const fadeUp = {
@@ -81,15 +81,22 @@ export function Hero({ setPage }: HeroProps) {
             variants={fadeUp}
             className="max-w-xl text-muted-foreground text-lg leading-relaxed text-pretty mb-10"
           >
-            Reliable, proactive IT solutions built for long-term success. We partner with
-            businesses to deliver enterprise-grade security and support.
+            Managed IT and cybersecurity for small businesses in Wilmington, NC and the
+            surrounding area. Clear per-user pricing, and direct support from the founder.
           </motion.p>
 
           {/* CTA Buttons */}
           <motion.div variants={fadeUp} className="flex flex-wrap gap-4 justify-center mb-16">
             <Button size="lg" onClick={() => setPage("contact")}>
-              Get Started
+              Get a Free Consultation
             </Button>
+            <a
+              href="tel:+19102508347"
+              className="inline-flex items-center gap-2 px-4 font-medium text-primary hover:underline"
+            >
+              <Phone className="w-4 h-4" />
+              (910) 250-8347
+            </a>
             <Button size="lg" variant="outline" onClick={() => setPage("services")}>
               View Services
             </Button>

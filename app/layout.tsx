@@ -7,9 +7,9 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'LongWave Technologies | Riding the Future of IT',
-  description: 'LongWave Technologies provides reliable managed IT services, cybersecurity, backup & recovery, and 24/7 support for businesses.',
-  generator: 'v0.app',
+  title: 'LongWave Technologies | Managed IT & Cybersecurity in Wilmington, NC',
+  description: 'Managed IT, cybersecurity, and backup & recovery for small businesses in the Wilmington, NC area, with clear per-user pricing and direct support from the founder.',
+  metadataBase: new URL('https://longwavetech.net'),
   icons: {
     icon: [
       {
@@ -29,6 +29,17 @@ export const metadata: Metadata = {
   },
 }
 
+const businessSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'LongWave Technologies',
+  url: 'https://longwavetech.net',
+  telephone: '+1-910-250-8347',
+  email: 'info@longwavetech.net',
+  description: 'Managed IT, cybersecurity, and backup & recovery for small businesses.',
+  areaServed: { '@type': 'City', name: 'Wilmington, NC' },
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -37,6 +48,10 @@ export default function RootLayout({
   return (
     <html lang="en" className="bg-background">
       <body className="font-sans antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema) }}
+        />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>

@@ -46,7 +46,7 @@ export function Footer({ setPage }: FooterProps) {
             </div>
             <p className="text-muted-foreground max-w-sm mb-4">
               Riding the Future of IT. We provide reliable managed IT services and
-              cybersecurity solutions for businesses of all sizes.
+              cybersecurity for small businesses in the Wilmington, NC area.
             </p>
             <p className="text-sm text-muted-foreground italic">
               Riding the Future of IT
@@ -87,14 +87,6 @@ export function Footer({ setPage }: FooterProps) {
           <p className="text-sm text-muted-foreground">
             &copy; {currentYear} LongWave Technologies. All rights reserved.
           </p>
-          <div className="flex gap-6 text-sm">
-            <button className="text-muted-foreground hover:text-foreground transition-colors">
-              Privacy Policy
-            </button>
-            <button className="text-muted-foreground hover:text-foreground transition-colors">
-              Terms of Service
-            </button>
-          </div>
         </div>
       </div>
     </footer>

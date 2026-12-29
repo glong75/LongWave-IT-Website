@@ -34,8 +34,20 @@ export function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    // Handle form submission
-    window.location.href = `mailto:info@longwavetech.net?subject=Contact from ${formData.name}&body=${formData.message}`
+    // Opens the visitor's email app with every field filled in
+    const subject = encodeURIComponent(
+      `Website inquiry from ${formData.name}${formData.company ? ` (${formData.company})` : ""}`
+    )
+    const body = encodeURIComponent(
+      [
+        formData.message,
+        "",
+        `Name: ${formData.name}`,
+        `Email: ${formData.email}`,
+        `Company: ${formData.company || "Not given"}`,
+      ].join("\r\n")
+    )
+    window.location.href = `mailto:info@longwavetech.net?subject=${subject}&body=${body}`
   }
 
   const contactInfo = [
@@ -53,8 +65,8 @@ export function Contact() {
     },
     {
       icon: MapPin,
-      label: "Location",
-      value: "Serving clients nationwide",
+      label: "Service area",
+      value: "Wilmington, NC area, with remote support nationwide",
       href: null,
     },
   ]
@@ -96,7 +108,7 @@ export function Contact() {
               <CardHeader>
                 <CardTitle>Send us a message</CardTitle>
                 <CardDescription>
-                  Fill out the form below and we&apos;ll get back to you within 24 hours.
+                  This opens your email app with the message ready to send. We reply within one business day. Prefer to talk? Call (910) 250-8347.
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -154,7 +166,7 @@ export function Contact() {
                   </div>
                   <Button type="submit" className="w-full">
                     <Send className="w-4 h-4 mr-2" />
-                    Send Message
+                    Open in Email
                   </Button>
                 </form>
               </CardContent>
@@ -203,7 +215,7 @@ export function Contact() {
               <h3 className="text-xl font-semibold mb-3">Why Choose LongWave?</h3>
               <ul className="space-y-2 text-muted-foreground">
                 <li>Proactive monitoring and maintenance</li>
-                <li>Rapid response times and dedicated support</li>
+                <li>Direct support from the founder</li>
                 <li>Transparent pricing with no hidden fees</li>
                 <li>Customized solutions for your business</li>
               </ul>

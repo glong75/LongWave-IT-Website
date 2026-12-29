@@ -21,12 +21,11 @@ export default function Home() {
     const handleKeyDown = (e: KeyboardEvent) => {
       // Don't trigger if game is already showing or user is typing in an input
       if (showGame) return
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+      if (e.target instanceof HTMLElement && e.target.closest("input, textarea, button, a")) {
         return
       }
 
       if (e.code === "Space") {
-        e.preventDefault()
         spaceCountRef.current += 1
 
         // Reset the timeout
@@ -36,6 +35,7 @@ export default function Home() {
 
         // If 3 spaces pressed, show the game
         if (spaceCountRef.current >= 3) {
+          e.preventDefault()
           setShowGame(true)
           spaceCountRef.current = 0
         } else {
